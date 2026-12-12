@@ -1,0 +1,9 @@
+{
+  "source": {
+    "url": "https://data.cms.gov/provider-data/sites/default/files/resources/610e4ab03db86f9cfac93530c3ba5a7c_1792706819/DFC_FACILITY_2.csv",
+    "modified": "2026-10-22"
+  },
+  "source_sha256": "9b0232d73b8aa9628b51bc76b7246b8590daa0393ec9dfd3126171ce571469ed",
+  "rows": 7471,
+  "snapshot_sha256": "b9aa9fc3067e3240e5754273f99a0671b83140ca8f9760c931c63e865e4f7efd"
+}

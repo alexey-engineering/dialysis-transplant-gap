@@ -1,0 +1,692 @@
+{
+  "release": "2026-10-22",
+  "periods": {
+    "pppw": "01Jan2025-31Dec2025",
+    "swr": "01Jan2022-31Dec2024"
+  },
+  "coverage": {
+    "centers": 7471,
+    "with_pppw": 7251,
+    "with_swr": 4463,
+    "without_stars": 452,
+    "stars_from_prior_year": 2781,
+    "patients": 485461.0,
+    "as_expected": 6712,
+    "better": 390,
+    "worse": 149,
+    "worse_at_zero": 75
+  },
+  "national": 0.169478,
+  "as_expected_share": 0.925665,
+  "as_expected_range": [
+    0.006,
+    0.509
+  ],
+  "spread": {
+    "p10": 0.072357,
+    "p90": 0.276842,
+    "ratio": 3.826067,
+    "p10_ci": [
+      0.068559,
+      0.076316
+    ],
+    "p90_ci": [
+      0.266188,
+      0.289004
+    ],
+    "ratio_ci": [
+      3.586074,
+      4.10054
+    ]
+  },
+  "partition": {
+    "center": 0.647707,
+    "county": 0.059997,
+    "state": 0.292296,
+    "signal": 0.72261,
+    "center_ci": [
+      0.582311,
+      0.710736
+    ],
+    "county_ci": [
+      -0.001433,
+      0.091957
+    ],
+    "state_ci": [
+      0.24547,
+      0.376697
+    ],
+    "signal_ci": [
+      0.697508,
+      0.747615
+    ]
+  },
+  "official_width": 1.873709,
+  "sensitivity": [
+    {
+      "information": 1.0,
+      "p10": 0.072357,
+      "p90": 0.276842,
+      "ratio": 3.826067,
+      "center": 0.647707,
+      "signal": 0.72261,
+      "hidden": 1232
+    },
+    {
+      "information": 0.75,
+      "p10": 0.077761,
+      "p90": 0.269799,
+      "ratio": 3.469612,
+      "center": 0.593458,
+      "signal": 0.626185,
+      "hidden": 652
+    },
+    {
+      "information": 0.5,
+      "p10": 0.088179,
+      "p90": 0.256877,
+      "ratio": 2.913121,
+      "center": 0.403561,
+      "signal": 0.426818,
+      "hidden": 95
+    }
+  ],
+  "odds": {
+    "For-profit": {
+      "or": 0.801007,
+      "low": 0.71112,
+      "high": 0.902257
+    },
+    "DaVita": {
+      "or": 1.150333,
+      "low": 1.044088,
+      "high": 1.26739
+    },
+    "Fresenius Medical Care": {
+      "or": 1.105939,
+      "low": 0.99992,
+      "high": 1.223198
+    },
+    "Other chain": {
+      "or": 1.137626,
+      "low": 1.03529,
+      "high": 1.250078
+    },
+    "Home hemodialysis training": {
+      "or": 1.18559,
+      "low": 1.137751,
+      "high": 1.235441
+    },
+    "Peritoneal dialysis": {
+      "or": 1.29524,
+      "low": 1.252064,
+      "high": 1.339905
+    },
+    "Late shift": {
+      "or": 0.998476,
+      "low": 0.965226,
+      "high": 1.03287
+    },
+    "Per 50 patients": {
+      "or": 0.973924,
+      "low": 0.948035,
+      "high": 1.00052
+    }
+  },
+  "high_rated_low_access": {
+    "centers": 93,
+    "of": 1611
+  },
+  "county_pairs": {
+    "pairs": 91097,
+    "counties": 913,
+    "mean_gap": 0.095447,
+    "double_or_more": 0.344248
+  },
+  "histogram": [
+    {
+      "bin": 0,
+      "worse": 142,
+      "as_expected": 441,
+      "better": 0
+    },
+    {
+      "bin": 5,
+      "worse": 7,
+      "as_expected": 1312,
+      "better": 0
+    },
+    {
+      "bin": 10,
+      "worse": 0,
+      "as_expected": 1691,
+      "better": 0
+    },
+    {
+      "bin": 15,
+      "worse": 0,
+      "as_expected": 1451,
+      "better": 0
+    },
+    {
+      "bin": 20,
+      "worse": 0,
+      "as_expected": 981,
+      "better": 0
+    },
+    {
+      "bin": 25,
+      "worse": 0,
+      "as_expected": 518,
+      "better": 22
+    },
+    {
+      "bin": 30,
+      "worse": 0,
+      "as_expected": 208,
+      "better": 86
+    },
+    {
+      "bin": 35,
+      "worse": 0,
+      "as_expected": 77,
+      "better": 108
+    },
+    {
+      "bin": 40,
+      "worse": 0,
+      "as_expected": 22,
+      "better": 74
+    },
+    {
+      "bin": 45,
+      "worse": 0,
+      "as_expected": 8,
+      "better": 47
+    },
+    {
+      "bin": 50,
+      "worse": 0,
+      "as_expected": 3,
+      "better": 53
+    }
+  ],
+  "label_check": [
+    {
+      "fifth": 1,
+      "centers": 825,
+      "share_min": 0.006,
+      "share_max": 0.09,
+      "swr": 0.498085,
+      "swr_low": 0.458831,
+      "swr_high": 0.535372
+    },
+    {
+      "fifth": 2,
+      "centers": 825,
+      "share_min": 0.09,
+      "share_max": 0.128,
+      "swr": 0.711188,
+      "swr_low": 0.660481,
+      "swr_high": 0.762963
+    },
+    {
+      "fifth": 3,
+      "centers": 824,
+      "share_min": 0.128,
+      "share_max": 0.167,
+      "swr": 0.894794,
+      "swr_low": 0.81419,
+      "swr_high": 0.960756
+    },
+    {
+      "fifth": 4,
+      "centers": 824,
+      "share_min": 0.167,
+      "share_max": 0.215,
+      "swr": 1.106857,
+      "swr_low": 1.035734,
+      "swr_high": 1.192847
+    },
+    {
+      "fifth": 5,
+      "centers": 824,
+      "share_min": 0.215,
+      "share_max": 0.509,
+      "swr": 1.404357,
+      "swr_low": 1.313186,
+      "swr_high": 1.493818
+    }
+  ],
+  "stars": [
+    {
+      "stars": 1,
+      "centers": 993,
+      "share": 0.10719,
+      "below_half": 0.423968,
+      "below_half_centers": 421
+    },
+    {
+      "stars": 2,
+      "centers": 1732,
+      "share": 0.132666,
+      "below_half": 0.271363,
+      "below_half_centers": 470
+    },
+    {
+      "stars": 3,
+      "centers": 2677,
+      "share": 0.168285,
+      "below_half": 0.154651,
+      "below_half_centers": 414
+    },
+    {
+      "stars": 4,
+      "centers": 1116,
+      "share": 0.219433,
+      "below_half": 0.070789,
+      "below_half_centers": 79
+    },
+    {
+      "stars": 5,
+      "centers": 495,
+      "share": 0.287929,
+      "below_half": 0.028283,
+      "below_half_centers": 14
+    }
+  ],
+  "states": [
+    {
+      "state": "MA",
+      "centers": 77,
+      "patients": 5780.0,
+      "share": 0.353273,
+      "q1": 0.279,
+      "q3": 0.416
+    },
+    {
+      "state": "RI",
+      "centers": 16,
+      "patients": 956.0,
+      "share": 0.322967,
+      "q1": 0.241,
+      "q3": 0.387
+    },
+    {
+      "state": "NH",
+      "centers": 20,
+      "patients": 1182.0,
+      "share": 0.307842,
+      "q1": 0.237,
+      "q3": 0.376
+    },
+    {
+      "state": "SD",
+      "centers": 22,
+      "patients": 1139.0,
+      "share": 0.267608,
+      "q1": 0.175,
+      "q3": 0.324
+    },
+    {
+      "state": "ME",
+      "centers": 20,
+      "patients": 1134.0,
+      "share": 0.255501,
+      "q1": 0.157,
+      "q3": 0.319
+    },
+    {
+      "state": "CA",
+      "centers": 723,
+      "patients": 69128.0,
+      "share": 0.233468,
+      "q1": 0.167,
+      "q3": 0.302
+    },
+    {
+      "state": "PA",
+      "centers": 286,
+      "patients": 15444.0,
+      "share": 0.226205,
+      "q1": 0.151,
+      "q3": 0.275
+    },
+    {
+      "state": "NJ",
+      "centers": 187,
+      "patients": 11477.0,
+      "share": 0.218302,
+      "q1": 0.152,
+      "q3": 0.27
+    },
+    {
+      "state": "NY",
+      "centers": 316,
+      "patients": 23953.0,
+      "share": 0.21183,
+      "q1": 0.145,
+      "q3": 0.252
+    },
+    {
+      "state": "CT",
+      "centers": 47,
+      "patients": 3583.0,
+      "share": 0.204198,
+      "q1": 0.151,
+      "q3": 0.272
+    },
+    {
+      "state": "MN",
+      "centers": 108,
+      "patients": 5044.0,
+      "share": 0.194334,
+      "q1": 0.119,
+      "q3": 0.242
+    },
+    {
+      "state": "VA",
+      "centers": 201,
+      "patients": 11920.0,
+      "share": 0.190849,
+      "q1": 0.126,
+      "q3": 0.23
+    },
+    {
+      "state": "MD",
+      "centers": 158,
+      "patients": 10402.0,
+      "share": 0.182762,
+      "q1": 0.122,
+      "q3": 0.225
+    },
+    {
+      "state": "IL",
+      "centers": 320,
+      "patients": 17105.0,
+      "share": 0.180046,
+      "q1": 0.113,
+      "q3": 0.233
+    },
+    {
+      "state": "CO",
+      "centers": 82,
+      "patients": 5055.0,
+      "share": 0.171302,
+      "q1": 0.115,
+      "q3": 0.215
+    },
+    {
+      "state": "NC",
+      "centers": 245,
+      "patients": 17784.0,
+      "share": 0.166418,
+      "q1": 0.106,
+      "q3": 0.204
+    },
+    {
+      "state": "SC",
+      "centers": 147,
+      "patients": 9531.0,
+      "share": 0.164233,
+      "q1": 0.105,
+      "q3": 0.212
+    },
+    {
+      "state": "LA",
+      "centers": 164,
+      "patients": 9251.0,
+      "share": 0.16044,
+      "q1": 0.1,
+      "q3": 0.206
+    },
+    {
+      "state": "MO",
+      "centers": 146,
+      "patients": 7890.0,
+      "share": 0.158781,
+      "q1": 0.093,
+      "q3": 0.204
+    },
+    {
+      "state": "DE",
+      "centers": 31,
+      "patients": 1857.0,
+      "share": 0.153554,
+      "q1": 0.086,
+      "q3": 0.195
+    },
+    {
+      "state": "TN",
+      "centers": 185,
+      "patients": 10318.0,
+      "share": 0.152437,
+      "q1": 0.09,
+      "q3": 0.198
+    },
+    {
+      "state": "TX",
+      "centers": 733,
+      "patients": 57027.0,
+      "share": 0.151549,
+      "q1": 0.099,
+      "q3": 0.198
+    },
+    {
+      "state": "FL",
+      "centers": 518,
+      "patients": 31271.0,
+      "share": 0.151001,
+      "q1": 0.092,
+      "q3": 0.203
+    },
+    {
+      "state": "IN",
+      "centers": 147,
+      "patients": 8503.0,
+      "share": 0.150158,
+      "q1": 0.096,
+      "q3": 0.189
+    },
+    {
+      "state": "ID",
+      "centers": 28,
+      "patients": 1453.0,
+      "share": 0.150085,
+      "q1": 0.095,
+      "q3": 0.181
+    },
+    {
+      "state": "IA",
+      "centers": 57,
+      "patients": 2804.0,
+      "share": 0.149545,
+      "q1": 0.103,
+      "q3": 0.186
+    },
+    {
+      "state": "WI",
+      "centers": 119,
+      "patients": 6168.0,
+      "share": 0.149432,
+      "q1": 0.097,
+      "q3": 0.196
+    },
+    {
+      "state": "UT",
+      "centers": 49,
+      "patients": 2499.0,
+      "share": 0.14609,
+      "q1": 0.079,
+      "q3": 0.176
+    },
+    {
+      "state": "MT",
+      "centers": 17,
+      "patients": 806.0,
+      "share": 0.142071,
+      "q1": 0.091,
+      "q3": 0.157
+    },
+    {
+      "state": "WY",
+      "centers": 10,
+      "patients": 376.0,
+      "share": 0.137551,
+      "q1": 0.146,
+      "q3": 0.194
+    },
+    {
+      "state": "MI",
+      "centers": 215,
+      "patients": 13278.0,
+      "share": 0.136317,
+      "q1": 0.082,
+      "q3": 0.173
+    },
+    {
+      "state": "GA",
+      "centers": 349,
+      "patients": 21003.0,
+      "share": 0.129546,
+      "q1": 0.071,
+      "q3": 0.169
+    },
+    {
+      "state": "OH",
+      "centers": 299,
+      "patients": 14250.0,
+      "share": 0.129126,
+      "q1": 0.07,
+      "q3": 0.175
+    },
+    {
+      "state": "KY",
+      "centers": 117,
+      "patients": 5500.0,
+      "share": 0.128302,
+      "q1": 0.067,
+      "q3": 0.169
+    },
+    {
+      "state": "NM",
+      "centers": 59,
+      "patients": 3763.0,
+      "share": 0.127243,
+      "q1": 0.086,
+      "q3": 0.161
+    },
+    {
+      "state": "KS",
+      "centers": 56,
+      "patients": 3077.0,
+      "share": 0.125772,
+      "q1": 0.082,
+      "q3": 0.147
+    },
+    {
+      "state": "AL",
+      "centers": 171,
+      "patients": 9177.0,
+      "share": 0.12461,
+      "q1": 0.072,
+      "q3": 0.152
+    },
+    {
+      "state": "NE",
+      "centers": 33,
+      "patients": 1797.0,
+      "share": 0.122272,
+      "q1": 0.068,
+      "q3": 0.137
+    },
+    {
+      "state": "ND",
+      "centers": 14,
+      "patients": 776.0,
+      "share": 0.120611,
+      "q1": 0.076,
+      "q3": 0.137
+    },
+    {
+      "state": "WA",
+      "centers": 111,
+      "patients": 8339.0,
+      "share": 0.119692,
+      "q1": 0.076,
+      "q3": 0.17
+    },
+    {
+      "state": "HI",
+      "centers": 39,
+      "patients": 3934.0,
+      "share": 0.115698,
+      "q1": 0.081,
+      "q3": 0.148
+    },
+    {
+      "state": "NV",
+      "centers": 51,
+      "patients": 5288.0,
+      "share": 0.115169,
+      "q1": 0.064,
+      "q3": 0.166
+    },
+    {
+      "state": "OR",
+      "centers": 68,
+      "patients": 4511.0,
+      "share": 0.11494,
+      "q1": 0.058,
+      "q3": 0.132
+    },
+    {
+      "state": "DC",
+      "centers": 14,
+      "patients": 1248.0,
+      "share": 0.110942,
+      "q1": 0.08,
+      "q3": 0.179
+    },
+    {
+      "state": "AZ",
+      "centers": 121,
+      "patients": 11295.0,
+      "share": 0.106967,
+      "q1": 0.058,
+      "q3": 0.137
+    },
+    {
+      "state": "MS",
+      "centers": 98,
+      "patients": 7099.0,
+      "share": 0.104029,
+      "q1": 0.06,
+      "q3": 0.134
+    },
+    {
+      "state": "OK",
+      "centers": 80,
+      "patients": 5886.0,
+      "share": 0.100711,
+      "q1": 0.05,
+      "q3": 0.128
+    },
+    {
+      "state": "WV",
+      "centers": 38,
+      "patients": 2107.0,
+      "share": 0.097703,
+      "q1": 0.074,
+      "q3": 0.134
+    },
+    {
+      "state": "AR",
+      "centers": 63,
+      "patients": 4504.0,
+      "share": 0.097372,
+      "q1": 0.057,
+      "q3": 0.125
+    }
+  ]
+}
